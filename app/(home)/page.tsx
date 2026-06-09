@@ -2,19 +2,15 @@ import Link from 'next/link';
 
 export default function HomePage() {
   return (
-    <main className="flex flex-col items-center justify-center flex-1 px-4 py-16 text-center">
-      <p className="text-sm font-semibold tracking-widest uppercase text-fd-primary mb-4">
-        FDA FAERS Q1 2024 — Independent Analysis
+  
       </p>
-      <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl mb-6 max-w-2xl">
-        ADHD medications are{' '}
-        <span className="text-fd-primary">4x safer</span>{' '}
-        than the average drug
+      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl mb-6 max-w-2xl">
+       This resource provides information addressing common questions and misconceptions regarding ADHD medications, clinical research, and adverse event reporting. The material is intended to inform interested parties and facilitate understanding of publicly available regulatory, clinical, and pharmacovigilance information, as well as describe the methodology and interpretation applied throughout this review.
+{' '}
+        <span className="text-fd-primary">Topics found in this resource include adverse event reporting, causality assessment, ADHD advisory committees, international clinical trials and good clinical practice, regulatory guidance, administrative and procedural processes, and topics that apply across multiple regulated products and healthcare settings.
+Some web links (URLs) embedded within referenced documents may have changed since the original documents were published. If you encounter a link that does not work, please search for the document using its title or citation information. For additional assistance, refer to the source documentation or contact the originating organization.</span>{' '}
       </h1>
-      <p className="text-lg text-fd-muted-foreground max-w-xl mb-8">
-        ADHD medications are suspected as a cause in only 25% of adverse event
-        reports — vs. ~100% for the average drug. 105 peer-reviewed studies.
-        25 countries. Managed care decision-makers deserve this data.
+      
       </p>
       <div className="flex gap-3 flex-wrap justify-center mb-16">
         <Link
